@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        flex-direction: column;
+        min-height: 100vh;
+        background-color: #38868A;
+    }
+    .container{
+        background-color: #38868A;
+        width:600px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap:20px;
+    }
+    .top{
+        display: flex;
+        justify-content: space-between;
+        gap:200px;
+    }
+    .left{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+    .right{
+        display: flex;
+        text-align: center;
+        gap:5px;
+    }
+    .right-1{
+        text-align: center;
+    }
+    .center{
+        background-color:#4F9496;
+        height: 260px;
+        width: 400px;
+        margin-top: 30px;
+    }
+    .center-top{
+        background-color:#4F9496;
+        margin-left:70px;
+    }
+    .big{
+        font-size: 100px;
+        background-color:#4F9496;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .start{
+        background-color: white;
+        padding: 10px;
+        width: 160px;
+    }
+    .under-center{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .start-main{
+        text-align: center;
+        margin-top: -30px;
+    }
+    .end{
+        background-color: rgb(255, 184, 184);
+        height: 200px;
+        width: 400px;
+    }
+    .button-end{
+        width: 400px;
+        height: 50px;
+        display: flex;
+        align-items: start;
+        flex-direction: row;
+        font-size: 15px;
+    }
+    .text{
+        margin-top:10px;
+    }
+    .task{
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    .tochka{
+        margin-left: 320px;
+    }
+    .photo-1{
+        width:40px;
+        border-radius: 50%;
+    }
+    .photo-2{
+        width:40px;
+    }
+    .photo-3{
+        width:30px;
+    }
+    .photo-4{
+        width:30px;
+        border-radius: 50%;
+    }
+    .photo-5{
+        width:40px;
+        border-radius: 50%;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="top">
+            <div class="left">
+                <img class="photo-1" src="images/check.png">
+                <span>Pomoocus</span>
+            </div>
+            <div class="right">
+                <button class="right-1"><img class="photo-2" src="images/reiting.png"> <span>Report</span></button>
+                <button class="right-1"><img class="photo-3" src="images/setting.png"><span>Setting</span></button>
+                <button class="right-1"><img class="photo-4" src="images/ava.png"><span>Sign In</span></button>
+            </div>
+        </div>
+        <div class="center">
+            <div class="center-top">
+                <button>Pomodoro</button>
+                <button>Short Break</button>
+                <button>Long Break</button>
+            </div>
+                <h1 class="big">05:00</h1>
+                <div class="start-main">
+                <button class="start">START</button>
+                </div>
+               
+        </div>
+        <div class="under-center">
+            <span>#1</span>
+            <span>13.09</span>
+        </div>
+        <div class="end">
+            <div class="top-end">
+                <span class="task">Task</span>
+                <button class="tochka">:</button>
+            </div>
+            <hr>
+            <div class="ending">
+                <button class="button-end"><img class="photo-5" src="images/check.png"><span class="text">react learning</span></button>
+                <button class="button-end"><img class="photo-5" src="images/check.png"><span class="text">12.09</span></button>
+                <button class="button-end"><img class="photo-5" src="images/check.png"><span class="text">13.09</span></button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
